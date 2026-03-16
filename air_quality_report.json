@@ -1,0 +1,129 @@
+{
+  "analysis_date": "2026-03-14T16:58:46.230932",
+  "title": "Ghana Air Quality Analysis - Time Series Forecasting",
+  "cities_analyzed": [
+    "Accra",
+    "Kumasi",
+    "Takoradi"
+  ],
+  "models": {
+    "ARIMA": {
+      "description": "AutoRegressive Integrated Moving Average",
+      "order": "(1, 1, 1)"
+    },
+    "AutoReg": {
+      "description": "Autoregressive model",
+      "lags": 24
+    }
+  },
+  "metrics_by_city": {
+    "ARIMA": {
+      "Accra": {
+        "MAE": 12.995969036950854,
+        "RMSE": 16.093396140530327,
+        "MAPE": 65.03154703905452,
+        "Direction_Accuracy": 0.8566533409480296
+      },
+      "Kumasi": {
+        "MAE": 15.178526849702049,
+        "RMSE": 18.816181862890712,
+        "MAPE": 65.69709364462113,
+        "Direction_Accuracy": 0.6853226727584237
+      },
+      "Takoradi": {
+        "MAE": 10.143966559021706,
+        "RMSE": 12.607359583091371,
+        "MAPE": 48.66289005829273,
+        "Direction_Accuracy": 0.7424328954882925
+      }
+    },
+    "AutoReg": {
+      "Accra": {
+        "MAE": 14.395568324449448,
+        "RMSE": 17.681507372507152,
+        "MAPE": 89.3033647086449,
+        "Direction_Accuracy": 50.59965733866362
+      },
+      "Kumasi": {
+        "MAE": 17.642755551565475,
+        "RMSE": 21.524263292337174,
+        "MAPE": 99.52691476128183,
+        "Direction_Accuracy": 50.31410622501428
+      },
+      "Takoradi": {
+        "MAE": 11.135819472128006,
+        "RMSE": 13.61882429891453,
+        "MAPE": 66.49812576544572,
+        "Direction_Accuracy": 44.14620217018847
+      }
+    }
+  },
+  "data_summaries": {
+    "Accra": [
+      {
+        "Metric": "Mean PM2.5",
+        "Value": 40.8050879796761
+      },
+      {
+        "Metric": "Std Dev",
+        "Value": 16.924257747406354
+      },
+      {
+        "Metric": "Min",
+        "Value": 5.0
+      },
+      {
+        "Metric": "Max",
+        "Value": 113.04972732568484
+      },
+      {
+        "Metric": "Median",
+        "Value": 40.76198216690901
+      }
+    ],
+    "Kumasi": [
+      {
+        "Metric": "Mean PM2.5",
+        "Value": 49.1444280033444
+      },
+      {
+        "Metric": "Std Dev",
+        "Value": 20.52819462577486
+      },
+      {
+        "Metric": "Min",
+        "Value": 5.0
+      },
+      {
+        "Metric": "Max",
+        "Value": 126.66684036736541
+      },
+      {
+        "Metric": "Median",
+        "Value": 48.97760628557426
+      }
+    ],
+    "Takoradi": [
+      {
+        "Metric": "Mean PM2.5",
+        "Value": 34.88133404158202
+      },
+      {
+        "Metric": "Std Dev",
+        "Value": 13.379907085537399
+      },
+      {
+        "Metric": "Min",
+        "Value": 5.0
+      },
+      {
+        "Metric": "Max",
+        "Value": 93.0243394475307
+      },
+      {
+        "Metric": "Median",
+        "Value": 34.730313620856265
+      }
+    ]
+  }
+}
